@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "title": "Volt — Master Gen-AI Webinar",
+    "description": "Launch faster and learn how to build AI landing pages."
+  },
+  "navbar": {
+    "type": "navbar",
+    "props": {
+      "brand": "Volt",
+      "links": [
+        { "label": "Features", "href": "#features" },
+        { "label": "Pricing", "href": "#pricing" },
+        { "label": "Webinar", "href": "#webinar" }
+        
+        
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "type": "hero",
+      "props": {
+        "eyebrow": "LIVE EVENT",
+        "headline": "Free Live Webinar: Build AI Landing Pages",
+        "subhead": "60 minutes of hands-on tactics + Q&A.",
+        "ctaLabel": "Save my seat",
+        "ctaHref": "#register",
+        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+      }
+    },
+    {
+  "type":"Partner",
+  "props":{}
+},
+   {
+  "type":"newfeature",
+  "props":{}
+},
+ 
+   {
+  "type": "pricing",
+  "props": {
+    "title": "Pricing",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$20",
+        "caption": "Perfect for small teams getting started.",
+        "features": [
+          "✅ 10 users",
+          "✅ 2GB of storage",
+          "✅ Email support",
+          "❌ Help center access",
+          "❌ Phone support"
+        ],
+        "cta": "Get Started",
+        "ctaHref": "#"
+      },
+      {
+        "name": "Pro",
+        "price": "$30",
+        "caption": "Great for growing teams and advanced needs.",
+        "features": [
+          "✅ 20 users",
+          "✅ 5GB storage",
+          "✅ Help center access",
+          "❌ Phone support"
+        ],
+        "cta": "Get Started",
+        "ctaHref": "#"
+      },
+      {
+        "name": "Enterprise",
+        "price": "$100",
+        "caption": "Best for large teams and organizations.",
+        "features": [
+          "✅ 50 users",
+          "✅ 20GB storage",
+          "✅ Phone support",
+          "✅ Community access"
+        ],
+        "cta": "Get Started",
+        "ctaHref": "#"
+      }
+    ]
+  }
+},
+   
+   
+    {
+      "type": "cta",
+      "props": {
+        "headline": "Ready to ship?",
+        "ctaLabel": "Start Free",
+        "ctaHref": "#"
+      }
+    },
+     {
+      "type": "webinar",
+      "props": {
+        "title": "Webinar",
+        "date": "Nov 20, 2025",
+        "host": "Waqar Muneer",
+        "bullets": ["Astro setup", "JSON block system", "Shipping templates"],
+        "ctaHref": "#register"
+      }
+    },
+     
+ {
+  "type": "testimonial",
+  "props": {
+    "title": "Customer Testimonials",
+    "subtitle": "Hear what our users say about us. We're always looking for ways to improve. If you have a positive experience with us, leave a review.",
+    "background": "radial-gradient(45rem_50rem_at_top,var(--color-indigo-100),white)",
+    "testimonials": [
+      {
+        "id": 1,
+        "name": "Emma Rodriguez",
+        "address": "Barcelona, Spain",
+        "image": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=200",
+        "rating": 5,
+        "review": "Exceptional service and attention to detail. Everything was handled professionally and efficiently from start to finish. Highly recommended!"
+      },
+      {
+        "id": 2,
+        "name": "Liam Johnson",
+        "address": "New York, USA",
+        "image": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200",
+        "rating": 4,
+        "review": "I’m truly impressed by the quality and consistency. The entire process was smooth, and the results exceeded all expectations. Thank you!"
+      },
+      {
+        "id": 3,
+        "name": "Sophia Lee",
+        "address": "Seoul, South Korea",
+        "image": "https://images.unsplash.com/photo-1701615004837-40d8573b6652?q=80&w=200",
+        "rating": 5,
+        "review": "Fantastic experience! From start to finish, the team was professional, responsive, and genuinely cared about delivering great results."
+      }
+    ]
+  }
+},
+
+{
+  "type":"portfolio",
+  "props":{}
+},
+
+{
+  "type":"newsletter",
+  "props":{}
+},
+
+{
+  "type": "faq",
+  "props": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Got questions? We’ve got answers!",
+    "faqs": [
+      {
+        "id": 1,
+        "question": "What services do you offer?",
+        "answer": "We provide web development, mobile app development, UI/UX design, and digital marketing services tailored to your business needs."
+      },
+      {
+        "id": 2,
+        "question": "How long does it take to complete a project?",
+        "answer": "The project timeline depends on its scope and complexity. Most projects are completed within 4 to 12 weeks."
+      },
+      {
+        "id": 3,
+        "question": "Do you provide post-launch support?",
+        "answer": "Yes! We offer ongoing support and maintenance to ensure your product continues to perform perfectly."
+      },
+        {
+        "id": 4,
+        "question": "How much will my project cost?",
+        "answer": "Pricing varies based on project size, features, and requirements. We provide a detailed quote after understanding your goals."
+      },
+      {
+        "id": 5,
+        "question": "Can you redesign my existing website or app?",
+        "answer": "Absolutely! We can refresh your existing website or app with a modern design, improved performance, and enhanced user experience."
+      },
+      {
+        "id": 6,
+        "question": "Do you work with startups or only large businesses?",
+        "answer": "We work with businesses of all sizes — from startups to established enterprises — providing solutions that scale with your growth."
+      },
+      {
+        "id": 7,
+        "question": "What technologies do you use?",
+        "answer": "We use modern frameworks and tools like React, Next.js, Flutter, Node.js, and more to deliver fast, secure, and scalable products."
+      }
+    ]
+  }
+},
+
+
+{
+  "type":"contact",
+  "props":{}
+}
+
+
+
+
+
+
+
+
+  ],
+  "footer": {
+    "type": "footer",
+    "props": {
+      "brand": "Volt",
+      "year": 2025
+    }
+  }
+}

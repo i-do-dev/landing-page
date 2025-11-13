@@ -1,0 +1,72 @@
+---
+// src/pages/[slug].astro
+import Base from "../layouts/Base.astro";
+import PageBuilder from "../components/blocks/PageBuilder.astro";
+import { fileURLToPath } from "url";
+import { dirname, resolve } from "path";
+import { readFile } from "fs/promises";
+
+export const prerender = false;
+
+const { slug } = Astro.params;
+
+// 🚫 Skip invalid requests
+if (slug === "favicon.ico") {
+  throw new Error("Skip favicon request");
+}
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const templatePath = resolve(__dirname, "../data/templates", `${slug}.json`);
+
+let pageData = null;
+
+try {
+  const raw = await readFile(templatePath, "utf8");
+  pageData = JSON.parse(raw);
+  console.log("✅ Template loaded:", templatePath);
+} catch (err) {
+  console.warn(`⚠️ Template not found for slug: ${slug}`);
+}
+
+// --- NEW: attempt to load additional content files like faq.json
+// If you want more external blocks, add loader logic here.
+let externalBlocks = [];
+
+try {
+  const faqPath = resolve(__dirname, "../data/templates", "faq.json");
+  const rawFaq = await readFile(faqPath, "utf8");
+  const faqJson = JSON.parse(rawFaq);
+
+  // Wrap the FAQ JSON into a block that PageBuilder understands:
+  // { type: "faq", props: <faqJson> }
+  externalBlocks.push({
+    type: "faq",
+    props: faqJson
+  });
+
+  console.log("✅ FAQ loaded and wrapped into a block:", faqPath);
+} catch (err) {
+  // file not present — that's fine; just don't add it
+  console.log("ℹ️ No standalone FAQ file found (or read failed) — skipping faq.json");
+}
+
+// ✅ Combine template blocks and external blocks
+const { meta = {}, navbar, footer, blocks = [] } = pageData || {};
+const allBlocks = [...blocks, ...externalBlocks];
+
+console.log("✅ Combined Blocks count:", allBlocks.length);
+console.log("Rendering blocks:", allBlocks.map(b => b.type));
+---
+
+<Base title={meta.title} description={meta.description} navbar={!!navbar} footer={!!footer}>
+  <Fragment slot="navbar">
+    {navbar && <PageBuilder blocks={[navbar]} />}
+  </Fragment>
+
+  <!-- Render all blocks -->
+  <PageBuilder blocks={allBlocks} />
+
+  <Fragment slot="footer">
+    {footer && <PageBuilder blocks={[footer]} />}
+  </Fragment>
+</Base>

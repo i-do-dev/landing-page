@@ -1,0 +1,21 @@
+{
+  "blocks": [
+    {
+      "type": "benefit",
+      "props": {
+        "title": "What Benefit Will You Get",
+        "blocks": [
+          { "id": 1, "text": "Free Consulting With Experet Saving Money" },
+          { "id": 2, "text": "Online Banking" },
+          { "id": 3, "text": "Investment Report Every Month" },
+          { "id": 4, "text": "Saving Money For The Future" },
+          { "id": 5, "text": "Online Transection" }
+        ],
+        "image_meta": {
+          "alt_text": "Laptop on a desk with a coffee cup, showing pop-up elements like a chat and a successful money transfer.",
+          "cta_text": "Money Transfer Succesfull"
+        }
+      }
+    }
+  ]
+}

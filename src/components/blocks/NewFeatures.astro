@@ -1,0 +1,130 @@
+---
+// You can add any Astro component script here (e.g., data fetching, imports)
+// For this static component, the script section can be empty.
+---
+
+<section class="max-w-6xl mx-auto px-8 py-16 lg:py-24">
+  {/* Header Section */}
+  <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center mb-16 lg:mb-20">
+    <div class="mb-8 lg:mb-0 lg:w-1/2">
+      <h2 class="text-5xl font-bold leading-tight text-gray-900 ">
+  Our Features <br /> you can get
+      </h2>
+    </div>
+    <div class="lg:w-1/2 flex flex-col sm:flex-row justify-between items-start sm:items-center">
+      <p class="text-lg text-gray-600  mb-6 sm:mb-0 sm:mr-8 max-w-md">
+        We offer a variety of interesting features that you can help increase your productivity at work and manage your project esaly
+      </p>
+      <button class="bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out whitespace-nowrap">
+        Get Started
+      </button>
+    </div>
+  </div>
+
+  {/* Feature Cards Grid */}
+  <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+    {/* Feature Card 1: Collaboration Teams */}
+    <div class=" rounded-2xl p-6 shadow-md flex flex-col h-full">
+      <div class="flex-grow flex items-center justify-center p-4">
+        {/* SVG for Collaboration Teams illustration */}
+        <svg class="w-full h-auto max-w-sm" viewBox="0 0 350 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="20" width="80" height="40" rx="8" fill="#5EEAD4"/>
+          <rect x="20" y="70" width="80" height="40" rx="8" fill="#2DD4BF"/>
+
+          <rect x="120" y="25" width="180" height="10" rx="5" fill="#E2E8F0"/>
+          <rect x="120" y="45" width="150" height="10" rx="5" fill="#E2E8F0"/>
+          <rect x="120" y="65" width="170" height="10" rx="5" fill="#E2E8F0"/>
+          <rect x="120" y="85" width="160" height="10" rx="5" fill="#E2E8F0"/>
+          <rect x="120" y="105" width="140" height="10" rx="5" fill="#E2E8F0"/>
+
+          <circle cx="50" cy="150" r="30" fill="#E0F2F7"/> {/* Light blue circle */}
+          <circle cx="150" cy="150" r="30" fill="#38BDF8"/> {/* Blue circle */}
+          <circle cx="250" cy="150" r="30" fill="#84CC16"/> {/* Green circle */}
+          <circle cx="250" cy="150" r="10" fill="#fff"/> {/* White center for green circle */}
+          <path d="M245 150h10M250 145v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/> {/* Plus sign for green circle */}
+
+          <path d="M305 35L330 45L305 55ZM305 35H320" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> {/* Play button for green circle */}
+          <circle cx="317" cy="45" r="8" fill="#2DD4BF"/>
+          <path d="M312 45L322 45M317 40L317 50" stroke="#fff" stroke-width="2" stroke-linecap="round"/> {/* White plus inside green circle */}
+
+        </svg>
+      </div>
+      <h3 class="text-2xl font-semibold text-gray-900 mb-2 mt-4">Collaberation Teams</h3>
+      <p class="text-gray-600">Here you can handle projects together with team virtually</p>
+    </div>
+
+    {/* Feature Card 2: Cloud Storage */}
+    <div class=" rounded-2xl p-6 shadow-md flex flex-col h-full">
+      <div class="flex-grow flex items-center justify-center p-4 relative">
+        {/* SVG for Cloud Storage illustration */}
+        <svg class="w-full h-auto max-w-sm" viewBox="0 0 350 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          {/* Main document card */}
+          <rect x="70" y="50" width="220" height="120" rx="12" fill="#ECFDF5"/> {/* Light green background */}
+          <rect x="80" y="60" width="200" height="70" rx="8" fill="#6EE7B7"/> {/* Darker green card */}
+          <text x="95" y="95" font-family="Arial" font-size="20" fill="#ffffff" font-weight="bold">Document File</text>
+          <text x="95" y="115" font-family="Arial" font-size="12" fill="#ffffff">456 GB | 1056 Items</text>
+          <circle cx="250" cy="75" r="10" fill="#ffffff"/>
+          <path d="M245 75h10M250 70v10" stroke="#6EE7B7" stroke-width="2" stroke-linecap="round"/> {/* Person icon placeholder */}
+
+          {/* Bar chart */}
+          <rect x="90" y="145" width="20" height="20" rx="4" fill="#6EE7B7"/>
+          <rect x="120" y="130" width="20" height="35" rx="4" fill="#6EE7B7"/>
+          <rect x="150" y="150" width="20" height="15" rx="4" fill="#6EE7B7"/>
+          <rect x="180" y="125" width="20" height="40" rx="4" fill="#6EE7B7"/>
+          <rect x="210" y="140" width="20" height="25" rx="4" fill="#6EE7B7"/>
+          <rect x="240" y="135" width="20" height="30" rx="4" fill="#6EE7B7"/>
+
+          {/* Icon at top left */}
+          <rect x="85" y="30" width="20" height="20" rx="4" fill="#6EE7B7"/>
+          <path d="M90 35h10M90 40h10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/> {/* Bars in icon */}
+          <circle cx="265" cy="40" r="10" fill="#6EE7B7"/>
+          <path d="M260 40h10M265 35v10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/> {/* Plus inside circle */}
+        </svg>
+      </div>
+      <h3 class="text-2xl font-semibold text-gray-900 mb-2 mt-4">Cloud Storage</h3>
+      <p class="text-gray-600">No nedd to worry about storage because we provide storage up to 2 TB</p>
+    </div>
+
+    {/* Feature Card 3: Daily Analytics */}
+    <div class=" rounded-2xl p-6 shadow-md flex flex-col h-full">
+      <div class="flex-grow flex items-center justify-center p-4 relative">
+        {/* SVG for Daily Analytics illustration */}
+        <svg class="w-full h-auto max-w-sm" viewBox="0 0 350 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          {/* Main background card */}
+          <rect x="30" y="30" width="290" height="150" rx="12" fill="#F8FAFC"/>
+
+          {/* Donut chart */}
+          <circle cx="210" cy="70" r="40" stroke="#E2E8F0" stroke-width="12"/>
+          <path d="M210 30 A40 40 0 0 1 244.64 50L210 70Z" fill="#38BDF8"/> {/* Blue segment */}
+          <path d="M210 30 A40 40 0 0 1 175.36 50L210 70Z" fill="#FACC15"/> {/* Yellow segment */}
+          <path d="M244.64 50 A40 40 0 0 1 175.36 50L210 70Z" fill="#6EE7B7"/> {/* Green segment */}
+          <path d="M210 70L244.64 50M210 70L175.36 50M210 70L210 30" stroke="#fff" stroke-width="2"/> {/* Center lines */}
+
+          {/* Percentages */}
+          <text x="180" y="70" font-family="Arial" font-size="14" fill="#38BDF8" font-weight="bold">60%</text>
+          <text x="230" y="70" font-family="Arial" font-size="14" fill="#FACC15" font-weight="bold">40%</text>
+
+          {/* Small icons on chart */}
+          <circle cx="180" cy="90" r="10" fill="#E0F2F7"/>
+          <path d="M180 85v10M175 90h10" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/> {/* User icon placeholder */}
+          <circle cx="240" cy="90" r="10" fill="#E0F2F7"/>
+          <path d="M240 85v10M235 90h10" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/> {/* Drop icon placeholder */}
+
+
+          {/* Bottom bars */}
+          <rect x="50" y="110" width="100" height="10" rx="4" fill="#E2E8F0"/>
+          <rect x="50" y="130" width="80" height="10" rx="4" fill="#E2E8F0"/>
+          <rect x="50" y="150" width="120" height="10" rx="4" fill="#E2E8F0"/>
+
+          {/* Shopping cart icon */}
+          <rect x="50" y="130" width="30" height="30" rx="6" fill="#6EE7B7"/>
+          <path d="M60 140h10l-2 5h-6l2-5zM62 148a1 1 0 100 2 1 1 0 000-2zM68 148a1 1 0 100 2 1 1 0 000-2z" fill="#ffffff"/>
+        </svg>
+      </div>
+      <h3 class="text-2xl font-semibold text-gray-900 mb-2 mt-4">Daily Analytics</h3>
+      <p class="">We always provide useful informatin to make it easier for you every day</p>
+    </div>
+
+  </div>
+</section>

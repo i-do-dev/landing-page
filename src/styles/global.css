@@ -1,0 +1,25 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ Global Light/Dark Defaults */
+html, body {
+  @apply transition-colors duration-300;
+}
+
+body {
+  @apply bg-background-light text-text-light dark:bg-background-dark dark:text-text-dark;
+}
+
+/* ✅ Headings & Text Defaults (no need to repeat in each component) */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-bold text-gray-900 dark:text-white;
+}
+
+p, li, span, a {
+  @apply text-gray-700 dark:text-gray-300;
+}

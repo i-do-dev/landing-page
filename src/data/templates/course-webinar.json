@@ -1,0 +1,8 @@
+{
+  "meta": { "title": "Master Gen-AI — Free Webinar", "description": "Join our live session." },
+  "blocks": [
+    { "type":"hero", "props": { "headline":"Free Live Webinar: Build AI Landing Pages", "subhead":"60 minutes of hands-on tactics + Q&A.", "ctaLabel":"Save my seat", "ctaHref":"#register" } },
+    { "type":"webinar", "props": { "title":"What you'll learn", "date":"Nov 20, 2025", "host":"Waqar Muneer", "bullets":["Astro setup","JSON block system","Shipping templates"], "ctaHref":"#register" } },
+    { "type":"lead-magnet", "props": { "title":"Register & get the Starter Kit", "copy":"Enter your email to get resources.", "action":"#register" } }
+  ]
+}
