@@ -1,0 +1,7 @@
+{
+  "meta":{"title":"Creator Kit — Free Templates"},
+  "blocks":[
+    { "type":"hero", "props":{"headline":"Grab the Creator Kit","subhead":"10 free landing page sections.","ctaLabel":"Download","ctaHref":"#"} },
+    { "type":"lead-magnet", "props":{"title":"Get the ZIP","copy":"Drop your email to receive the kit."} }
+  ]
+}

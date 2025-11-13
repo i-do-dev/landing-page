@@ -1,0 +1,126 @@
+<!-- ---
+interface Props {
+  brand?: string;
+  year?: number;
+  bgColor?: string;
+}
+
+const {
+  brand = "",
+  year = new Date().getFullYear(),
+  bgColor = "bg-gray-900"
+}: Props = Astro.props;
+---
+
+<footer class={`w-full text-center py-6 ${bgColor} mt-16 border-t border-gray-200`}>
+  <p class="text-white">
+    © {year} {brand}. All rights reserved.
+  </p>
+</footer> -->
+---
+interface Social {
+  platform: string;
+  href: string;
+}
+
+interface Props {
+  brand?: string;
+  year?: number;
+  bgColor?: string;
+  socials?: Social[];
+}
+
+const {
+  brand = "Volt",
+  year = new Date().getFullYear(),
+  bgColor = "bg-gray-900",
+  socials = [
+    { platform: "Facebook", href: "https://facebook.com" },
+    { platform: "LinkedIn", href: "https://linkedin.com" },
+    { platform: "YouTube", href: "https://youtube.com" },
+    { platform: "Twitter", href: "https://twitter.com" }
+  ]
+}: Props = Astro.props;
+---
+
+<footer class={`w-full text-center py-8 ${bgColor} mt-16 border-t border-gray-800`}>
+  <div class="flex flex-col items-center gap-4">
+    <div class="flex gap-6 text-gray-300 ">
+      {socials.map((s) => (
+        <a
+          href={s.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={s.platform}
+          class="hover:text-indigo-400 transition "
+        >
+          {s.platform === "Facebook" && (
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12.07C22 6.51 17.52 2 12 2S2 6.51 2 12.07c0 5.01 3.66 9.16 8.44 9.93v-7.03H8.08v-2.9h2.36V9.75c0-2.33 1.38-3.62 3.49-3.62.99 0 2.03.18 2.03.18v2.23h-1.14c-1.13 0-1.49.7-1.49 1.42v1.7h2.54l-.41 2.9h-2.13v7.03C18.34 21.23 22 17.08 22 12.07Z" />
+            </svg>
+          )}
+          {s.platform === "LinkedIn" && (
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 0h-14C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5ZM7.5 20.5H4.5v-11h3v11ZM6 8.67a1.74 1.74 0 1 1 0-3.48 1.74 1.74 0 0 1 0 3.48Zm14.5 11.83h-3v-5.7c0-1.36-.03-3.11-1.89-3.11-1.89 0-2.18 1.47-2.18 3v5.81h-3v-11h2.89v1.5h.04c.4-.75 1.38-1.54 2.84-1.54 3.04 0 3.6 2 3.6 4.59v6.45Z" />
+            </svg>
+          )}
+          {s.platform === "YouTube" && (
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M21.6 7.2a2.66 2.66 0 0 0-1.87-1.88C18 5 12 5 12 5s-6 0-7.73.32A2.66 2.66 0 0 0 2.4 7.2 27.94 27.94 0 0 0 2 12a27.94 27.94 0 0 0 .4 4.8 2.66 2.66 0 0 0 1.87 1.88C6 19 12 19 12 19s6 0 7.73-.32a2.66 2.66 0 0 0 1.87-1.88A27.94 27.94 0 0 0 22 12a27.94 27.94 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z" />
+            </svg>
+          )}
+          {s.platform === "Twitter" && (
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 22.4 1a9.14 9.14 0 0 1-2.83 1.08A4.52 4.52 0 0 0 16.11 0c-2.5 0-4.52 2.04-4.52 4.54 0 .36.04.7.11 1.03A12.8 12.8 0 0 1 1.64.89a4.53 4.53 0 0 0-.61 2.28c0 1.56.79 2.93 2 3.74A4.51 4.51 0 0 1 .96 6v.06c0 2.18 1.53 4 3.56 4.42-.37.1-.76.15-1.17.15-.28 0-.56-.03-.82-.08.57 1.77 2.19 3.06 4.11 3.1A9.05 9.05 0 0 1 0 19.54 12.77 12.77 0 0 0 6.92 21c8.3 0 12.84-6.9 12.84-12.88 0-.2 0-.39-.01-.59A9.1 9.1 0 0 0 23 3Z" />
+            </svg>
+          )}
+        </a>
+      ))}
+    </div>
+
+    <p class="text-gray-400 text-sm ">© {year} {brand}. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+<!-- 
+---
+// This is a pure Astro component using Tailwind CSS classes for styling.
+// Ensure Tailwind is configured in your Astro project for these classes to work.
+
+// You can define social media links here or pass them as props:
+const socialLinks = [
+  { href: "#", iconClass: "fa-brands fa-square-facebook", label: "Facebook" },
+  { href: "#", iconClass: "fa-brands fa-instagram", label: "Instagram" },
+  { href: "#", iconClass: "fa-brands fa-x-twitter", label: "X (Twitter)" },
+  { href: "#", iconClass: "fa-brands fa-github", label: "GitHub" },
+  { href: "#", iconClass: "fa-brands fa-youtube", label: "YouTube" },
+];
+---
+
+<footer class="bg-gray-900 text-white py-4 px-6 rounded-lg w-full">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    
+    <p class="text-sm text-gray-400">
+      © 2024 Your Company, Inc. All rights reserved.
+    </p>
+
+    <div class="flex space-x-4 sm:space-x-6">
+      
+      {socialLinks.map((link) => (
+        <a 
+          href={link.href} 
+          aria-label={link.label} 
+          class="text-gray-400 hover:text-white transition-colors duration-200"
+        >
+          <span class={link.iconClass + ' text-xl'}>
+             {/* Fallback characters for demonstration if icons aren't set up */}
+             {link.label.charAt(0)}
+          </span>
+        </a>
+      ))}
+
+    </div>
+  </div>
+</footer> -->

@@ -1,0 +1,28 @@
+---
+interface FeatureItem {
+  title: string;
+  desc: string;
+}
+
+interface Props {
+  title?: string;
+  tagline?: string;
+  items?: FeatureItem[];
+}
+
+const { title, tagline, items = [] }: Props = Astro.props;
+---
+
+<section id="features" class="px-6 py-16 max-w-6xl mx-auto">
+  {title && <h2 class="text-3xl font-bold">{title}</h2>}
+  {tagline && <p class="text-gray-600 mt-2">{tagline}</p>}
+
+  <div class="grid md:grid-cols-3 gap-6 mt-8">
+    {items.map((f: FeatureItem, idx: number) => (
+      <div class="p-6 rounded-2xl border">
+        <div class="text-xl font-semibold">{f.title}</div>
+        <p class="text-gray-600 mt-2">{f.desc}</p>
+      </div>
+    ))}
+  </div>
+</section>

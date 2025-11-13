@@ -1,0 +1,31 @@
+---
+import "../styles/global.css";
+const { title = "Volt", description = "", navbar = true, footer = true } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+
+    <!-- ✅ Apply saved theme instantly -->
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem('theme') || 'light';
+        if (theme === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+
+  <body class="min-h-screen bg-background-light text-text-light dark:bg-background-dark dark:text-text-dark transition-colors duration-300">
+    {navbar && <slot name="navbar" />}
+
+    <main class="min-h-[70vh] transition-colors duration-300">
+      <slot />
+    </main>
+
+    {footer && <slot name="footer" />}
+  </body>
+</html>

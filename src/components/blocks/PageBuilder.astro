@@ -1,0 +1,66 @@
+---
+import Hero from "../blocks/Hero.astro";
+import Features from "../blocks/Features.astro";
+import Navbar from "../blocks/Navbar.astro";
+import Footer from "../blocks/Footer.astro";
+import Pricing from "./Pricing.astro";
+import CTA from "./CTA.astro";
+import Webinar from "../blocks/Webinar.astro"; // ✅ NEW IMPORT
+import LeadMagnet from "./LeadMagnet.astro";
+import Testimonials from "./Testimonials.astro";
+import NewsLetter from "./NewsLetter.astro";
+import PartnerSupportSection from "./PartnerSupportSection.astro";
+import NewFeature from "./NewFeatures.astro";
+import FAQ from "./FAQ.astro";
+import ContactForm from "./ContactForm.astro";
+import Proftfolio from "./Portfolio.astro";
+
+const registry = {
+  hero: Hero,
+  features: Features,
+  navbar: Navbar,
+  footer: Footer,
+  pricing: Pricing,
+  cta: CTA,
+  webinar: Webinar,
+  leadmagnet: LeadMagnet,
+  testimonial: Testimonials,
+  newsletter: NewsLetter,
+  Partner: PartnerSupportSection,
+  newfeature: NewFeature,
+  faq: FAQ,
+  contact: ContactForm,
+  portfolio: Proftfolio,
+};
+
+interface Block {
+  type: keyof typeof registry;
+  props?: Record<string, any>;
+}
+
+interface Props {
+  blocks?: Block[];
+}
+
+const { blocks = [] } = Astro.props as Props;
+
+console.log("Rendering blocks:", blocks);
+---
+
+{
+  blocks.length === 0 && (
+    <p class="text-center text-gray-400 mt-20">⚠️ No blocks to render</p>
+  )
+}
+
+{
+  blocks.map((b) => {
+    const Cmp = registry[b.type];
+    if (!Cmp) {
+      console.warn(`⚠️ Unknown block type: ${b.type}`);
+      return <p class="text-red-500">⚠️ Unknown block type: {b.type}</p>;
+    }
+    const SafeCmp = Cmp as any;
+    return <SafeCmp {...(b.props || {})} />;
+  })
+}

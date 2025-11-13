@@ -1,0 +1,27 @@
+---
+import hero from "../assets/hero.jpg"; 
+interface Props {
+  eyebrow?: string;
+  headline?: string;
+  subhead?: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+  image?: string;
+}
+
+
+const { eyebrow, headline, subhead, ctaLabel = "Get Started", ctaHref = "#", image }: Props = Astro.props;
+---
+
+<section id="hero" class="px-6 py-20 max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <p class="text-red-600 font-bold">Hero component loaded!</p>
+    {eyebrow && <p class="text-sm uppercase tracking-widest text-gray-500 ">{eyebrow}</p>}
+    <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mt-2">{headline}</h1>
+    <p class="text-lg  text-gray-600 mt-4">{subhead}</p>
+    <a href={ctaHref} class="inline-block mt-6 px-5 py-3 rounded-2xl bg-black text-white">
+      {ctaLabel}
+    </a>
+  </div>
+  {image && <img src={image} alt={headline} class="w-full rounded-2xl shadow" loading="eager" />}
+</section>

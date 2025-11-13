@@ -1,0 +1,11 @@
+{
+  "meta":{"title":"Launch your App"},
+  "blocks":[
+    { "type":"hero", "props":{"headline":"Ship your MVP landing today","subhead":"Built with Astro.", "ctaLabel":"See templates"} },
+    { "type":"features", "props":{"title":"Why this kit","items":[
+      {"title":"Speed","desc":"Static & cached."},
+      {"title":"Simplicity","desc":"Just JSON."},
+      {"title":"Style","desc":"Clean Tailwind UI."}
+    ]}}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {"title":"Acorn — Simple SaaS Billing"},
+  "blocks": [
+    { "type":"hero", "props":{"headline":"Pricing that scales with you","subhead":"Pick a plan and grow.","ctaLabel":"Start trial","ctaHref":"#"} },
+    { "type":"features", "props": { "title":"Included in every plan", "items":[
+      {"title":"No backend","desc":"Pure Astro/JSON."},
+      {"title":"SEO-friendly","desc":"Static HTML output."},
+      {"title":"Composable","desc":"Add only what you need."}
+    ] } },
+    { "type":"pricing", "props": { "plans":[
+      {"name":"Starter","price":"$9","caption":"New projects","features":["1 project","Email support"]},
+      {"name":"Growth","price":"$29","caption":"Teams","features":["10 projects","Priority support"]},
+      {"name":"Pro","price":"$59","caption":"Unlimited","features":["Unlimited projects","SLA"]}
+    ] } }
+  ]
+}
