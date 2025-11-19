@@ -1,0 +1,69 @@
+<section 
+  class="w-full py-20 
+  bg-gradient-to-b from-gray-100 to-white 
+  dark:from-[#1b2238] dark:to-[#131827] 
+  text-gray-900 dark:text-gray-200 transition"
+>
+
+  <!-- Title -->
+  <div class="text-center max-w-2xl mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-3">Optional: Go Pro!</h2>
+    <p class="opacity-80">
+      Upgrade your Carrd experience! Go Pro from just <strong>$9 / year</strong> (yup, per year)
+      and get access to Pro-exclusive features like:
+    </p>
+  </div>
+
+  <!-- Features Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto mt-12 px-6">
+    {[ 
+           ["Widgets + Embeds", "Add embeds like Stripe, PayPal, Gumroad, YouTube, and more."],
+               ["Google Analytics", "Track traffic using your own Analytics ID."],
+                     ["Forms", "Enable contact, signup, and payment-enabled forms."],
+      ["Custom Domains", "Publish sites to your own domains with free SSL support."],
+      ["More Sites", "Build and publish more than three sites from one account."],
+
+   
+  
+      ["No Branding", "Remove platform branding from your footer."]
+    ].map(([title, desc]) => (
+      <div class="flex gap-4 p-5 rounded-xl transition-all duration-300 border border-gray-200 dark:border-gray-700 hover:shadow-lg hover:scale-105 cursor-pointer bg-white dark:bg-[#1f2436]">
+        
+        <!-- SVG Icon -->
+        <svg 
+          class="w-7 h-7 text-green-500 flex-shrink-0 transition-transform duration-300 group-hover:rotate-12" 
+          fill="none" 
+          stroke="currentColor" 
+          stroke-width="2" 
+          viewBox="0 0 24 24"
+        >
+          <path stroke-linecap="round" stroke-linejoin="round" 
+            d="M5 13l4 4L19 7" />
+        </svg>
+
+        <div>
+          <h3 class="font-semibold text-lg">{title}</h3>
+          <p class="opacity-70 text-sm">{desc}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <!-- Bottom Info -->
+  <div class="text-center mt-16 px-4">
+    <p class="text-sm opacity-70">
+      Try it free for 7 days. PayPal and major cards accepted.
+    </p>
+
+    <button 
+      class="mt-6 px-8 py-3 
+      bg-gray-900 text-white 
+      dark:bg-blue-600 dark:text-white 
+      rounded-md font-medium 
+      hover:opacity-90 transition"
+    >
+      Learn More
+    </button>
+  </div>
+
+</section>

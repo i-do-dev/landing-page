@@ -8,13 +8,20 @@ interface Props {
   brand?: string;
   links?: Link[];
 }
-
+const navLinks = [
+  { title: "Home", href: "/" },
+  { title: "About", href: "/about" },
+  { title: "Services", href: "/services" },
+  { title: "Team", href: "/team" },
+  { title: "Contact", href: "/contact" },
+]
 const {
-  brand = "Volt",
+  
+  brand = "Landing Page",
   links = [
-    { label: "Features", href: "#features" },
-    { label: "Pricing", href: "#pricing" },
-    { label: "Webinar", href: "#webinar" },
+    { label: "Home", href: "#Home" },
+    { label: "Contact", href: "#contact" },
+    
   ],
 }: Props = Astro.props;
 ---
