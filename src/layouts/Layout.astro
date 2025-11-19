@@ -1,22 +1,41 @@
-<!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
-</html>
+---
+import "../styles/tailwind.css";
+import Footer from "../components/blocks/Footer.astro";
+import Navbar from "../components/blocks/Navbar.astro";
+import { ClientRouter } from "astro:transitions";
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>
+const { title } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{title ? title : "Landing Page"}</title>
+
+    <!-- Tab icon (favicon) -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Optional fallback for older browsers -->
+    <link rel="alternate icon" href="/favicon.png" />
+
+    <ClientRouter />
+
+    <!-- Apply saved theme instantly -->
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem('theme') || 'light';
+        if (theme === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+
+  <body class="min-h-screen bg-background-light text-text-light dark:bg-background-dark dark:text-text-dark transition-colors duration-300">
+    <Navbar />
+
+    <!-- Main content -->
+    <main class="min-h-screen">
+      <slot />
+    </main>
+
+    <Footer />
+  </body>
+</html>

@@ -1,22 +1,4 @@
-<!-- ---
-interface Props {
-  brand?: string;
-  year?: number;
-  bgColor?: string;
-}
 
-const {
-  brand = "",
-  year = new Date().getFullYear(),
-  bgColor = "bg-gray-900"
-}: Props = Astro.props;
----
-
-<footer class={`w-full text-center py-6 ${bgColor} mt-16 border-t border-gray-200`}>
-  <p class="text-white">
-    © {year} {brand}. All rights reserved.
-  </p>
-</footer> -->
 ---
 interface Social {
   platform: string;
@@ -31,7 +13,7 @@ interface Props {
 }
 
 const {
-  brand = "Volt",
+  brand = "Landing Page",
   year = new Date().getFullYear(),
   bgColor = "bg-gray-900",
   socials = [
@@ -43,7 +25,7 @@ const {
 }: Props = Astro.props;
 ---
 
-<footer class={`w-full text-center py-8 ${bgColor} mt-16 border-t border-gray-800`}>
+<footer class={`w-full text-center py-8  mt-16 border-t border-gray-800`}>
   <div class="flex flex-col items-center gap-4">
     <div class="flex gap-6 text-gray-300 ">
       {socials.map((s) => (
